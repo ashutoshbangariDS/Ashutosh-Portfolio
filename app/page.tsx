@@ -46,7 +46,7 @@ const certifications = [
 
         <p className="mt-8 text-zinc-400 max-w-2xl mx-auto">
           Supply Chain Analyst combining operational planning experience
-          with data analytics to improve availability, cost, and performance.
+          with data analytics to improve availability, cost, and performance. As a Masters in Data Analytics looking for a role as an Analyst or Engineer to optimize models.
           Skilled in Power BI, SQL, Excel automation, and forecasting models.
         </p>
 
@@ -74,6 +74,24 @@ const certifications = [
   </h2>
 
   <div className="grid md:grid-cols-3 gap-6">
+    <div className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 hover:border-blue-500/40 transition">
+  <h3 className="text-xl font-semibold mb-3">
+    Fake Review Detection (NLP)
+  </h3>
+
+  <p className="text-zinc-400 text-sm mb-4">
+    Built GRU and DistilBERT+GRU models to classify Fake vs Genuine reviews. Best model achieved <b>86% test accuracy</b> with confusion matrix + training/validation analysis.
+  </p>
+
+  <a
+    href="https://github.com/ashutoshbangariDS/Fake_ReviewsDetection"
+    target="_blank"
+    rel="noreferrer"
+    className="text-blue-400 text-sm hover:underline"
+  >
+    View on GitHub →
+  </a>
+</div>
 
   <div className="bg-zinc-900 p-6 rounded-2xl border border-zinc-800 hover:border-blue-500/40 transition">
 
